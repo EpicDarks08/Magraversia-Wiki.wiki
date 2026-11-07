@@ -71,10 +71,12 @@ iSkellz
 ----------------------
 Jhmvq
 ----------------------
-(hay mas pero no tengo acceso a la lista y tampoco me acuerdo)
+iGreenBrothres_
 ----------------------
-Tu pensaras: que mal amigo eres! deberías acordarte de todos! Bueno, a veces, tambien soy humano, tener
-limite de memoría celebral es lo que precisamente me hace humano....al fin y al cabo todos lo somos ¿no?
+Itzcrimen_
+----------------------
+itsArank098
+----------------------
 
 --------------------------------------------------------------------------------------------------------
 
@@ -99,4 +101,14 @@ Chemdawg - Baneo permanente - motivo: Tpakill, toxicidad, estafa, robo, grifeo [
 Apelación: Disponible
 ------------------------------------------------------------------------------------------------------------
 sofia_15 - baneo permanente - motivo: violación del Codice, tpakill [...]
-Apelación: disponible
+Apelación: Disponible
+------------------------------------------------------------------------------------------------------------
+bnhds - baneo permanente - motivo: matar con dobles
+Apelación: Disponible
+------------------------------------------------------------------------------------------------------------
+xAxl_ - baneo permanente - motivo: matar con dobles
+Apelación: Disponible
+------------------------------------------------------------------------------------------------------------
+mattsitaa - baneo permanente - motivo: matar con dobles
+Apelación: Disponible
+------------------------------------------------------------------------------------------------------------
